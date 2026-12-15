@@ -1,0 +1,10 @@
+#cookies{position:fixed;z-index:1000;bottom:14px;left:14px;width:min(420px,100% - 28px);max-height:80dvh;overflow:auto;background:white;border:1px solid var(--line);box-shadow:0 6px 32px #103e3430;padding:18px;border-radius:16px;font-size:15px;line-height:1.45}
+#cookies strong{font-size:18px}
+#cookies p{margin:6px 0;font-size:inherit}
+#cookies details{border:0;padding:0}
+#cookies summary,#cookies a,#cookie-settings{text-decoration:underline;text-underline-offset:3px}
+#cookies summary{display:list-item;cursor:pointer;font-size:inherit;padding:5px 0}
+#cookies summary:after{display:none}
+#cookies div{display:flex;gap:12px;margin-top:10px}
+#cookies button{flex:1;background:var(--ink);color:white;font-weight:bold;min-height:44px;border-radius:24px}
+#cookies button:hover{background:var(--green)}
